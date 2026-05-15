@@ -1,0 +1,6 @@
+@ApiIA_HostAddress = http://localhost:5220
+
+GET {{ApiIA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
